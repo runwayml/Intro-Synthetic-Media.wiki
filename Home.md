@@ -1,1 +1,1 @@
-2020 Spring
+- [2020 Spring](https://github.com/runwayml/Intro-Synthetic-Media/wiki/2020-Spring)
