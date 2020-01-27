@@ -1,1 +1,2 @@
 - [Week 1](https://github.com/runwayml/Intro-Synthetic-Media/wiki/Week-1-2020-Spring), Intro to ML
+- [Week 2](https://github.com/runwayml/Intro-Synthetic-Media/wiki/Week-2-2020-Spring), ML for Designers
