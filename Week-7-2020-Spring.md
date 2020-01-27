@@ -9,7 +9,7 @@ Final assignment presentations are on **Friday, 03/13, at 9:00 - 11:30 am**. Eve
 * What's your design and development process? Anything you learned during the process
 * Next steps: If you had more time to work on this, what would you do next?
 
-Please document your final assignment on your blog or GitHub pages, and add your link below. This is due **03/20 **. For project documentation, please include the following:
+Please document your final assignment on your blog or GitHub pages, and add your link below. This is due **03/18**. For project documentation, please include the following:
 
 * Title
 * Sketch link
