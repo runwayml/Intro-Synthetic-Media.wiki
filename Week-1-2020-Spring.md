@@ -1,8 +1,7 @@
 # Homework:
 
-- Reading: [Is this AI? We drew you a flowchart to work it out](https://www.technologyreview.com/s/612437/what-is-machine-learning-we-drew-you-another-flowchart/)
-- Video: 
-  - [Intro to ml5](https://www.youtube.com/watch?v=yNkAuWz5lnY)
+- Reading: [What’s the Difference Between Artificial Intelligence, Machine Learning and Deep Learning?](https://blogs.nvidia.com/blog/2016/07/29/whats-difference-artificial-intelligence-machine-learning-deep-learning-ai/)
+- Video:
   - [Image classifier with ml5 and MobileNet](https://www.youtube.com/watch?v=yNkAuWz5lnY)
   - [How to Run a model in Runway](https://youtu.be/db1USOwbRPQ)
 - Coding: 
