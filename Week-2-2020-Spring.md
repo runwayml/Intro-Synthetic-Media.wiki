@@ -1,0 +1,22 @@
+# Homework:
+
+- Use any ML models to create a new image/video/text, write down your design process and what would you like to improve in the future. You can use ml5.js, Runway or Runway Plugins.
+
+# Resources:
+- [RunwayML-for-Photoshop](https://github.com/runwayml/RunwayML-for-Photoshop)
+- [RunwayML-for-Unity](https://github.com/runwayml/RunwayML-for-Unity)
+
+## Projects
+- [AI Brushes](https://nurecas.com/ai-brushes)
+- [Neural network generated faces from segmentation masks with Unity](https://www.youtube.com/watch?v=Ng7v9EkWXsA)
+- [Yacht Music Video](https://www.youtube.com/watch?v=_yz8QYzcfxI&feature=youtu.be)
+- [nixel-Body](http://cmuems.com/2018/60212f/nixel/10/12/nixel-body/)
+- [Synthetic Postcards](https://experiments.runwayml.com/synthetic_postcard/)
+- [Advances in Deep Learning for Image Analysis report](http://feed.grantcuster.com/post/20190708T190512354Z)
+- [TouchDesigner + PoseNet with Runway](https://github.com/BarakChamo/TD_PoseNet)
+
+# Questions?
+* add your question here
+
+# Add your name / link to your assignment below
+- Your name, [Project name](Project Link), Project Description
