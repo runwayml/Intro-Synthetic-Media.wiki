@@ -1,2 +1,6 @@
 - [Week 1](https://github.com/runwayml/Intro-Synthetic-Media/wiki/Week-1-2020-Spring), Intro to ML
 - [Week 2](https://github.com/runwayml/Intro-Synthetic-Media/wiki/Week-2-2020-Spring), ML for Designers
+- [Week 3](https://github.com/runwayml/Intro-Synthetic-Media/wiki/Week-3-2020-Spring), Image Generation
+- [Week 4](https://github.com/runwayml/Intro-Synthetic-Media/wiki/Week-4-2020-Spring), Final Assignment Proposal
+- [Week 5](https://github.com/runwayml/Intro-Synthetic-Media/wiki/Week-5-2020-Spring), Text Generation
+- [Week 7](https://github.com/runwayml/Intro-Synthetic-Media/wiki/Week-7-2020-Spring), Final Presentation
