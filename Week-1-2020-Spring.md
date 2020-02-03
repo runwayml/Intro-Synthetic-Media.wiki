@@ -25,3 +25,4 @@
 
 # Add your name / link to your assignment below
 - Your name, [Project name](Project Link), Project Description
+- Aditya Jain, [Image classification of historical newspapers](https://sigri.me/blog/intro-to-synthetic-media-assignment-1), Labelling of images found in historical newspapers from the [Chronicling America API](https://chroniclingamerica.loc.gov/) 
