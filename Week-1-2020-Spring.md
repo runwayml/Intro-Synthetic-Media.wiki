@@ -28,3 +28,4 @@
 - Aditya Jain, [Image classification of historical newspapers](https://sigri.me/blog/intro-to-synthetic-media-assignment-1), Labelling of images found in historical newspapers from the [Chronicling America API](https://chroniclingamerica.loc.gov/) 
 - Wei Kang, [blog](https://wp.nyu.edu/weikang/intro-to-synthetic-media-week01-about-ml5-js-and-runway/),[ICM-sound project with Nikhil](https://editor.p5js.org/veronicakang059/sketches/YHLuFga0O),[ICM-midterm project](https://editor.p5js.org/veronicakang059/sketches/miKNxDWAT)
 - Beste Saylar,[blog](https://www.bestesaylar.com/synthetic-media),[code](https://editor.p5js.org/bestesaylar/sketches/1EsmmwDZ_)
+- Dina Khalil, [Blog](https://dinashkhalil.wixsite.com/blog/post/runway-vs-ml5), [p5 Sketch using ml5; poseNet](https://editor.p5js.org/dinakhalil1/sketches/A9EtPAMb)
