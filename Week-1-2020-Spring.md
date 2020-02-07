@@ -31,3 +31,4 @@
 - Dina Khalil, [Blog](https://dinashkhalil.wixsite.com/blog/post/runway-vs-ml5), [p5 Sketch using ml5; poseNet](https://editor.p5js.org/dinakhalil1/sketches/A9EtPAMb)
 - Dawn Sinkowski, [ML image processing](https://wp.nyu.edu/dawnsink/its-aflute-a-traverse-flute/), using ml5 and RunwayML to process images 
 - Chenshan Gao / Cats Only + Z-depth / [Blog](https://chenshangao.squarespace.com/intro-to-synthetic-media)
+- Ji Park [Blog](https://jiparkitp.tumblr.com/tagged/SyntheticMedia)
