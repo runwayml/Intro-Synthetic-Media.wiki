@@ -1,1 +1,0 @@
-Ji Park [Blog](https://jiparkitp.tumblr.com/tagged/SyntheticMedia)
