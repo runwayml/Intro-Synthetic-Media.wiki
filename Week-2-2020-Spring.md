@@ -20,3 +20,4 @@
 
 # Add your name / link to your assignment below
 - Your name, [Project name](Project Link), Project Description
+- Aditya Jain, [Colorizing old B&W images](https://www.sigri.me/blog/intro-to-synthetic-media-assignment-2), Colorizing old black and white photographs from the Library of Congress’ Prints and Photographs collection
