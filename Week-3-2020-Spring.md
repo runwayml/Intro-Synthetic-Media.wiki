@@ -4,8 +4,9 @@
   * [The Coding Train Coding Challenge #150: AI Rainbows with RunwayML and p5.js](https://thecodingtrain.com/CodingChallenges/150-runway-rainbows.html)
 - Coding: 
   - Train a StyleGAN model with your own data using Runway.
-  - Write down how did you collect data, are you satisfied with the results, what do you plan to do to improve the results.
-  - If you like your model, publish it to share it with other people.(Optional)
+  - Use this [Explore StyleGAN features](https://editor.p5js.org/yining/sketches/lJUZecC1)(Need to run Stylegan at `localhost:8000` in Runway) to find one interesting feature and document it in your blog.
+  - In your blog, write down how did you collect data, are you satisfied with the results, what do you plan to do to improve the results.
+  - If you like your model, publish it to share it with other people. (Optional)
 
 ### Resources
 * [StyleGAN: None of These Faces Are Real](https://youtu.be/-cOYwZ2XcAc) from Two Minute Papers
