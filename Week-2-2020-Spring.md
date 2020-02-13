@@ -23,3 +23,4 @@
 - Aditya Jain, [Colorizing old B&W images](https://www.sigri.me/blog/intro-to-synthetic-media-assignment-2), Colorizing old black and white photographs from the Library of Congress’ Prints and Photographs collection
 - Dina Khalil, [DeOldifying the 50s](https://dinashkhalil.wixsite.com/blog/post/deoldifying-the-50s)
 - Ji Park, https://jiparkitp.tumblr.com/post/190809744934/week-2
+- Gil Sperling, [crusing the latent space] (https://docs.google.com/presentation/d/1SdgVUjJFZyjzcAE2hNeeSv5vzdg2a7AP0p-WdOR0upg/edit?usp=sharing)
