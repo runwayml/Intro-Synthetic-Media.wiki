@@ -22,3 +22,4 @@
 - Your name, [Project name](Project Link), Project Description
 - Aditya Jain, [Colorizing old B&W images](https://www.sigri.me/blog/intro-to-synthetic-media-assignment-2), Colorizing old black and white photographs from the Library of Congress’ Prints and Photographs collection
 - Dina Khalil, [DeOldifying the 50s](https://dinashkhalil.wixsite.com/blog/post/deoldifying-the-50s)
+- Ji Park, https://jiparkitp.tumblr.com/post/190809744934/week-2
