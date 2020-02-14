@@ -26,3 +26,4 @@
 - Gil Sperling, [cruising the latent space](https://docs.google.com/presentation/d/1SdgVUjJFZyjzcAE2hNeeSv5vzdg2a7AP0p-WdOR0upg/edit?usp=sharing), [blog post](http://www.gilsperling.com/playing-with-machine-learning/)
 - S.J. Zhang, [What if Picasso Copied Matisse?](https://www.notion.so/sjzhan9/ISM-Week2-1b895f7c0a13465ba5fd8e305aa4eefe)
 - Chenshan Gao, [AI writes my thesis statement about AI](https://chenshangao.squarespace.com/intro-to-synthetic-media)
+- Chenhe Zhang, [Random Text to Images](http://chenhezhangnickitp.hosting.nyu.edu/synthetic-media/synthetic-media_2/)
