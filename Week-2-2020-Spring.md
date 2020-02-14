@@ -25,4 +25,5 @@
 - Ji Park, https://jiparkitp.tumblr.com/post/190809744934/week-2
 - Gil Sperling, [crusing the latent space](https://docs.google.com/presentation/d/1SdgVUjJFZyjzcAE2hNeeSv5vzdg2a7AP0p-WdOR0upg/edit?usp=sharing)
 - S.J. Zhang, [What if Picasso Copied Matisse?](https://www.notion.so/sjzhan9/ISM-Week2-1b895f7c0a13465ba5fd8e305aa4eefe)
+
 -Chenshan Gao [AI writes my thesis statement about AI](https://chenshangao.squarespace.com/intro-to-synthetic-media)
