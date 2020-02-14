@@ -30,3 +30,4 @@
 - Nicole Ginelli, [Illo Experiments](https://www.notion.so/nicoleginelli/Class-2-Runway-PS-27484ce189d840fbb6a69e51c80f9c06)
 - Jason Xu, [Recreating Monet](https://wp.nyu.edu/jiaxinxu/2020/02/14/intro-to-synthetic-media-recreating-monets-painting/)
 - Wei Kang,[Vector generate image test](https://wp.nyu.edu/weikang/intro-to-synthetic-media-week-02-generate-a-picture/)
+- Lynne Yun, [ML Explorations with Runway] (http://www.lynneyun.com/spring-20-synthetic-media/2020/2/12/trying-out-runway-ml)
