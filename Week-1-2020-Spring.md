@@ -32,3 +32,4 @@
 - Dawn Sinkowski, [ML image processing](https://wp.nyu.edu/dawnsink/its-aflute-a-traverse-flute/), using ml5 and RunwayML to process images 
 - Chenshan Gao / Cats Only + Z-depth / [Blog](https://chenshangao.squarespace.com/intro-to-synthetic-media)
 - Ji Park [Blog](https://jiparkitp.tumblr.com/tagged/SyntheticMedia)
+- Nicole Ginelli [Blog](https://www.notion.so/nicoleginelli/Class-1-BodyPix-c75a19e361864afd8b69e6f426d0b487)
