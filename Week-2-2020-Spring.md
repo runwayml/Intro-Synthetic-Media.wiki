@@ -23,6 +23,6 @@
 - Aditya Jain, [Colorizing old B&W images](https://www.sigri.me/blog/intro-to-synthetic-media-assignment-2), Colorizing old black and white photographs from the Library of Congress’ Prints and Photographs collection
 - Dina Khalil, [DeOldifying the 50s](https://dinashkhalil.wixsite.com/blog/post/deoldifying-the-50s)
 - Ji Park, https://jiparkitp.tumblr.com/post/190809744934/week-2
-- Gil Sperling, [crusing the latent space](https://docs.google.com/presentation/d/1SdgVUjJFZyjzcAE2hNeeSv5vzdg2a7AP0p-WdOR0upg/edit?usp=sharing), [blog post](http://www.gilsperling.com/playing-with-machine-learning/)
+- Gil Sperling, [cruising the latent space](https://docs.google.com/presentation/d/1SdgVUjJFZyjzcAE2hNeeSv5vzdg2a7AP0p-WdOR0upg/edit?usp=sharing), [blog post](http://www.gilsperling.com/playing-with-machine-learning/)
 - S.J. Zhang, [What if Picasso Copied Matisse?](https://www.notion.so/sjzhan9/ISM-Week2-1b895f7c0a13465ba5fd8e305aa4eefe)
 - Chenshan Gao, [AI writes my thesis statement about AI](https://chenshangao.squarespace.com/intro-to-synthetic-media)
