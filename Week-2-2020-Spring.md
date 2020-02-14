@@ -28,4 +28,4 @@
 - Chenshan Gao, [AI writes my thesis statement about AI](https://chenshangao.squarespace.com/intro-to-synthetic-media)
 - Chenhe Zhang, [Random Text to Images](http://chenhezhangnickitp.hosting.nyu.edu/synthetic-media/synthetic-media_2/)
 - Nicole Ginelli, [Illo Experiments](https://www.notion.so/nicoleginelli/Class-2-Runway-PS-27484ce189d840fbb6a69e51c80f9c06)
--- Jason Xu, [Recreating Monet](https://wp.nyu.edu/jiaxinxu/2020/02/14/intro-to-synthetic-media-recreating-monets-painting/)
+- Jason Xu, [Recreating Monet](https://wp.nyu.edu/jiaxinxu/2020/02/14/intro-to-synthetic-media-recreating-monets-painting/)
