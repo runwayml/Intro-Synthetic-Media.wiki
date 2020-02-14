@@ -32,3 +32,4 @@
 - Wei Kang,[Vector generate image test](https://wp.nyu.edu/weikang/intro-to-synthetic-media-week-02-generate-a-picture/)
 - Lynne Yun, [ML Explorations with Runway](http://www.lynneyun.com/spring-20-synthetic-media/2020/2/12/trying-out-runway-ml)
 - Tündi Szász, [PoseNet Experiment](http://www.tundiszasz.com/itp/category/Machine+Learning)
+- Beste Saylar, (RunwayML for AdobePhotosop)[https://www.bestesaylar.com/synthetic-media]
