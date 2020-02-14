@@ -27,3 +27,4 @@
 - S.J. Zhang, [What if Picasso Copied Matisse?](https://www.notion.so/sjzhan9/ISM-Week2-1b895f7c0a13465ba5fd8e305aa4eefe)
 - Chenshan Gao, [AI writes my thesis statement about AI](https://chenshangao.squarespace.com/intro-to-synthetic-media)
 - Chenhe Zhang, [Random Text to Images](http://chenhezhangnickitp.hosting.nyu.edu/synthetic-media/synthetic-media_2/)
+- Nicole Ginelli, [Illo Experiments](https://www.notion.so/nicoleginelli/Class-2-Runway-PS-27484ce189d840fbb6a69e51c80f9c06)
