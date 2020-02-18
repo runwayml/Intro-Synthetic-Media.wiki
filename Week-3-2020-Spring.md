@@ -24,3 +24,4 @@
 # Add your name / link to your assignment below
 - Your name, [Project name](Project Link), Project Description
 - Chenhe Zhang, [Week_3 Homework](http://chenhezhangnickitp.hosting.nyu.edu/)
+- Tündi Szász [Blog](http://www.tundiszasz.com/itp/category/Machine+Learning)
