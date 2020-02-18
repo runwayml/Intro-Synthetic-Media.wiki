@@ -34,3 +34,4 @@
 - Ji Park [Blog](https://jiparkitp.tumblr.com/tagged/SyntheticMedia)
 - Nicole Ginelli [Blog](https://www.notion.so/nicoleginelli/Class-1-BodyPix-c75a19e361864afd8b69e6f426d0b487)
 - Chenhe Zhang [Blog](http://chenhezhangnickitp.hosting.nyu.edu/synthetic-media/synthetic-meida_1/)
+- Tündi Szász [Blog](http://www.tundiszasz.com/itp/category/Machine+Learning)
