@@ -27,3 +27,4 @@
 - Tündi Szász [Blog](http://www.tundiszasz.com/itp/category/Machine+Learning)
 - Dina Khalil [Blog](https://dinashkhalil.wixsite.com/blog/post/stylegan)
 - Chenshan Gao, [Calligraphy to Calder](https://chenshangao.squarespace.com/intro-to-synthetic-media)
+- Wei Kang,[blog](https://wp.nyu.edu/weikang/intro-to-synthetic-media-week03-train-a-model/)
