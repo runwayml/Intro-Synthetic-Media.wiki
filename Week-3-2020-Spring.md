@@ -29,3 +29,4 @@
 - Chenshan Gao, [Calligraphy to Calder](https://chenshangao.squarespace.com/intro-to-synthetic-media)
 - Wei Kang,[blog](https://wp.nyu.edu/weikang/intro-to-synthetic-media-week03-train-a-model/)
 - Ji Park [blog] (https://jiparkitp.tumblr.com/post/190939141209/week-3)
+- Jason Xu,[blog](https://wp.nyu.edu/jiaxinxu/2020/02/21/intro-to-synthetic-media-style-transfer-from-qi-baishi/)
