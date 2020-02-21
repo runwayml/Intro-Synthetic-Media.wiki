@@ -26,4 +26,4 @@
 - Chenhe Zhang, [Week_3 Homework](http://chenhezhangnickitp.hosting.nyu.edu/)
 - Tündi Szász [Blog](http://www.tundiszasz.com/itp/category/Machine+Learning)
 - Dina Khalil [Blog](https://dinashkhalil.wixsite.com/blog/post/stylegan)
-- Chenshan Gao [Calligraphy to Calder](https://chenshangao.squarespace.com/intro-to-synthetic-media)
+- Chenshan Gao, [Calligraphy to Calder](https://chenshangao.squarespace.com/intro-to-synthetic-media)
