@@ -31,3 +31,4 @@
 - Ji Park [blog] (https://jiparkitp.tumblr.com/post/190939141209/week-3)
 - Jason Xu,[blog](https://wp.nyu.edu/jiaxinxu/2020/02/21/intro-to-synthetic-media-style-transfer-from-qi-baishi/)
 - S.J. Zhang, [wwek3](https://www.notion.so/sjzhan9/ISM-Week3-25b7f5412d4c442599aeb500d31f8f0e)
+- Aditya Jain [blog post](https://sigri.me/blog/intro-to-synthetic-media-assignment-3)
