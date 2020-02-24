@@ -7,7 +7,7 @@ The main idea is to build a simple but working application that demonstrates you
 
 ## Proposal Guidelines
 
-It's up to you to determine how to best present your idea. Be prepared to present for a few minutes with visual aids. Show us your inspirations or make a prototype (even if it's just on paper). At a minimum, prepare the following:
+Document the following elements in a blog post. Add links to your post and slides below.
 
 * Project title.
 * One sentence description: Can you summarize your idea in one sentence? Stick to the facts -- what are you planning to make?
@@ -17,8 +17,6 @@ It's up to you to determine how to best present your idea. Be prepared to presen
 * Audience: Who are you making the project for? How do you expect your audience to interact with your piece? What will their experience be like?
 * Challenges: What is your biggest technical and/or conceptual challenge you anticipate?
 * Code sketches: This is not required but if you have sketches in progress share them as additional links for feedback.
-
-Document the above elements in a blog post. Add links to your post and slides below.
 
 ### Guidelines for Giving Proposal Feedback
 
