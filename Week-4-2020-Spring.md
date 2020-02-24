@@ -11,14 +11,14 @@ It's up to you to determine how to best present your idea. Be prepared to presen
 
 * Project title.
 * One sentence description: Can you summarize your idea in one sentence? Stick to the facts -- what are you planning to make?
-* Project abstract: ~250 word description of your project.
+* Project abstract: description of your project.
 * Inspiration: How did you become interested in this idea?
 * Visual reference: Drawings, photos, artworks, texts, or other media that relate to your idea.
 * Audience: Who are you making the project for? How do you expect your audience to interact with your piece? What will their experience be like?
 * Challenges: What is your biggest technical and/or conceptual challenge you anticipate?
 * Code sketches: This is not required but if you have sketches in progress share them as additional links for feedback.
 
-Document the above elements in a blog post and selectively edit the material to present with slides. Add links to your post and slides below. Plan to present your idea in ~-3-4 minutes leaving about 5 minutes for discussion.
+Document the above elements in a blog post. Add links to your post and slides below.
 
 ### Guidelines for Giving Proposal Feedback
 
@@ -44,7 +44,6 @@ You can start your project proposal by thinking about -
 - Do you have any questions, or need any help? Conceptually and technically.
 
 ## Inspirations:
-- [Workshop: Creativity Disrupted](https://gitlab.fhnw.ch/hgk-ml/hgk-ml-seminars/tree/master/creativity-disrupted)
 - [Google AI experiments](https://experiments.withgoogle.com/collection/ai)
 - [tf.js Gallery](https://github.com/tensorflow/tfjs/blob/master/GALLERY.md)
 - [tf.js Demos](https://www.tensorflow.org/js/demos)
