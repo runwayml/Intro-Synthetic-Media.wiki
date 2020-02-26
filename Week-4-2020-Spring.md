@@ -52,3 +52,4 @@ You can start your project proposal by thinking about -
 # Add your name/link to your final proposal below
 - Your name, [Project name](Project Link), Project Description
 - Chenhe, [Final Idea](http://chenhezhangnickitp.hosting.nyu.edu/synthetic-media/synthetic-media_4-final-proposal/)
+- Dina Khalil, [Blog](https://dinashkhalil.wixsite.com/blog/post/spread-different-cultures-like-confetti)
