@@ -61,3 +61,4 @@ You can start your project proposal by thinking about -
 - Aditya Jain [Chronicling America](https://www.sigri.me/blog/intro-to-synthetic-media-final-project-proposal)
 - Jason Xu [Final Proposal](https://wp.nyu.edu/jiaxinxu/2020/02/28/synthetic-media-final-proposal/)
 - Gil Sperling, [final project proposal](http://www.gilsperling.com/final-project-proposal/)
+- Chenshan Gao, [Final Proposal: Generative City](https://chenshangao.squarespace.com/config/pages/5e38804238ee471473911492)
