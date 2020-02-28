@@ -63,4 +63,4 @@ You can start your project proposal by thinking about -
 - Gil Sperling, [final project proposal](http://www.gilsperling.com/final-project-proposal/)
 - Chenshan Gao, [Final Proposal: Generative City](https://chenshangao.squarespace.com/intro-to-synthetic-media/2020/2/28/week-4-final-project-proposal)
 - Ashwita Palekar, [Midterm Idea and playing with GPT-2](http://ashwitapalekar.com/midterm-idea-and-playing-with-gpt-2/)
-- Nicole Ginelli [Ambient Animator](https://www.notion.so/nicoleginelli/Class-5-Project-Proposal-7d43c9a2eb7144d39ac9b293a7cd8ff9)
+- Nicole Ginelli [Ambient Animator](https://www.notion.so/nicoleginelli/Class-4-Project-Proposal-7d43c9a2eb7144d39ac9b293a7cd8ff9)
