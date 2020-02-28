@@ -55,3 +55,4 @@ You can start your project proposal by thinking about -
 - Dina Khalil, [Blog](https://dinashkhalil.wixsite.com/blog/post/spread-different-cultures-like-confetti)
 - SJ, [Final Idea](https://www.notion.so/sjzhan9/ISM-Week4-c12bba68101e47c595f120d3cff65561)
 - Beste, [Final Idea](https://www.bestesaylar.com/synthetic-media)
+- Wei Kang, [Final Project](https://wp.nyu.edu/weikang/intro-to-synthetic-media-week04-random-museum/)
