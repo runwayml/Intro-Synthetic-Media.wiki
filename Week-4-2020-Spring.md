@@ -57,3 +57,4 @@ You can start your project proposal by thinking about -
 - Beste, [Final Idea](https://www.bestesaylar.com/synthetic-media)
 - Wei Kang, [Final Project](https://wp.nyu.edu/weikang/intro-to-synthetic-media-week04-random-museum/)
 - Tündi Szász, [Final Ideas](http://www.tundiszasz.com/itp/category/Machine+Learning)
+- Ji Park https://jiparkitp.tumblr.com/post/611175822742650880/final-project-proposal
