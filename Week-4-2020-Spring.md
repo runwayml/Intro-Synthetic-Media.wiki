@@ -59,3 +59,4 @@ You can start your project proposal by thinking about -
 - Tündi Szász, [Final Ideas](http://www.tundiszasz.com/itp/category/Machine+Learning)
 - Ji Park https://jiparkitp.tumblr.com/post/611175822742650880/final-project-proposal
 - Aditya Jain [Chronicling America](https://www.sigri.me/blog/intro-to-synthetic-media-final-project-proposal)
+- Jason Xu [Final Proposal](https://wp.nyu.edu/jiaxinxu/2020/02/28/synthetic-media-final-proposal/)
