@@ -28,7 +28,7 @@ Please add your name/link to your final project below. This is in random order, 
 - [Your full name](Your portfolio link/twitter), [Project name](Blog link with images/videos), Project short description, [Live demo](optional, live demo link)
 - 9:10 Welcome!
 - 9:12 S.J. (Shijie) Zhang https://startupgenerator.app
-- 9:22 Jiaxin Xu
+- 9:22 Jiaxin Xu [blog](https://wp.nyu.edu/jiaxinxu/2020/03/13/synthetic-media-final-experiments-with-generative-ink-wash-paintings/)
 - 9:32 Dina Khalil
 - 9:42 Aditya Jain
 - 9:52 Wei Kang [slide](https://docs.google.com/presentation/d/10z5EXL6Zp5V3-MxgITSEbE2LH7er2mkjF9d7JCWGhc8/edit?usp=sharing),[blog](https://wp.nyu.edu/weikang/intro-to-synthetic-media-final-proposal-unnoticed-city-residents/)
