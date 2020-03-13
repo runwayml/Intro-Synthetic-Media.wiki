@@ -44,4 +44,4 @@ Please add your name/link to your final project below. This is in random order, 
 - 11:00 Ji (Jieun) Park https://jiparkitp.tumblr.com/post/612426731840798720/ji-text-generator-final-project
 - 11:10 Tündi Szász [blog](http://www.tundiszasz.com/itp/category/Machine+Learning)
 - 11:20 Chenshan Gao https://chenshangao.squarespace.com/intro-to-synthetic-media
-- 11:30 Chenhe Zhang
+- 11:30 Chenhe Zhang (http://chenhezhangnickitp.hosting.nyu.edu/synthetic-media/synthetic-media_final-project/)
