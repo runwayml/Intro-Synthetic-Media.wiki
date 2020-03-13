@@ -31,7 +31,7 @@ Please add your name/link to your final project below. This is in random order, 
 - 9:22 Jiaxin Xu
 - 9:32 Dina Khalil
 - 9:42 Aditya Jain
-- 9:52 Wei Kang
+- 9:52 Wei Kang [slide](https://docs.google.com/presentation/d/10z5EXL6Zp5V3-MxgITSEbE2LH7er2mkjF9d7JCWGhc8/edit?usp=sharing)
 - 10:02 Lynne Yun
 - 10:12 Ashwita Palekar
 
