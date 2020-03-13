@@ -38,7 +38,7 @@ Please add your name/link to your final project below. This is in random order, 
 ## 10:22 Break(8 mins)
 
 - 10:30 Nicole Ginelli
-- 10:40 Gil Sperling
+- 10:40 Gil Sperling, [melodic interpolations #1/#2](https://editor.p5js.org/gsper/present/DCEf7hUC),[melodic interpolations #3/#4](https://editor.p5js.org/gsper/present/gzysRvlh)
 - 10:50 Beste Saylar
 - 11:00 Ji (Jieun) Park https://jiparkitp.tumblr.com/post/612426731840798720/ji-text-generator-final-project
 - 11:10 Tündi Szász
