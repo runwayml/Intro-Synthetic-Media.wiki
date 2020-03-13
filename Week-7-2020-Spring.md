@@ -40,7 +40,7 @@ Please add your name/link to your final project below. This is in random order, 
 
 - 10:30 Nicole Ginelli [Ambient Animator](https://www.notion.so/nicoleginelli/Ambient-Animator-decd9f1cfce64af485656a6d56de9ad4)
 - 10:40 Gil Sperling, [melodic interpolations #1/#2](https://editor.p5js.org/gsper/present/DCEf7hUC),[melodic interpolations #3/#4](https://editor.p5js.org/gsper/present/gzysRvlh)
-- 10:50 Beste Saylar [blog](https://www.bestesaylar.com/synthetic-media)[slide](https://docs.google.com/presentation/d/17LRbh9oulYIgctT2yShi-xycc6EAhtsHEJ4pD6vuQQM/edit?usp=sharing)
+- 10:50 Beste Saylar [blog](https://www.bestesaylar.com/synthetic-media),[slide](https://docs.google.com/presentation/d/17LRbh9oulYIgctT2yShi-xycc6EAhtsHEJ4pD6vuQQM/edit?usp=sharing)
 - 11:00 Ji (Jieun) Park https://jiparkitp.tumblr.com/post/612426731840798720/ji-text-generator-final-project
 - 11:10 Tündi Szász
 - 11:20 Chenshan Gao https://chenshangao.squarespace.com/intro-to-synthetic-media
