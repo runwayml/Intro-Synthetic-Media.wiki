@@ -42,5 +42,5 @@ Please add your name/link to your final project below. This is in random order, 
 - 10:50 Beste Saylar
 - 11:00 Ji (Jieun) Park https://jiparkitp.tumblr.com/post/612426731840798720/ji-text-generator-final-project
 - 11:10 Tündi Szász
-- 11:20 Chenshan Gao
+- 11:20 Chenshan Gao https://chenshangao.squarespace.com/intro-to-synthetic-media
 - 11:30 Chenhe Zhang
