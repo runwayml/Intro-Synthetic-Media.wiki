@@ -33,7 +33,7 @@ Please add your name/link to your final project below. This is in random order, 
 - 9:42 Aditya Jain
 - 9:52 Wei Kang [slide](https://docs.google.com/presentation/d/10z5EXL6Zp5V3-MxgITSEbE2LH7er2mkjF9d7JCWGhc8/edit?usp=sharing),[blog](https://wp.nyu.edu/weikang/intro-to-synthetic-media-final-proposal-unnoticed-city-residents/)
 - 10:02 Lynne Yun [blog](http://www.lynneyun.com/spring-20-synthetic-media/2020/3/11/tarot-card-generation-with-machine-learning)
-- 10:12 Ashwita Palekar
+- 10:12 Ashwita Palekar [blog] (http://ashwitapalekar.com/runwayml-final-project-with-a-slight-tweak/)
 
 ## 10:22 Break(8 mins)
 
